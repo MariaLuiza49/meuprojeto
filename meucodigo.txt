@@ -1,0 +1,45 @@
+//using System;
+
+// alterando arquivo
+
+//class Questao3
+//{
+//    public static void Main(string[] args)
+//    {
+//        Console.WriteLine("Digite um numero inteiro:");
+//        int numero = int.Parse(Console.ReadLine());
+
+//        for (int i = 1; i <= 10; i++)
+//        {
+//            Console.WriteLine(numero + " x " + i + " = " + (numero * i));
+//        }
+//    }
+//}
+
+//using System;
+
+//class Questao2
+//{
+//    public static void Main(string[] args)
+//    {
+//        int numero = 1;
+
+//        int soma = 0;
+        
+//        while (numero != 0)
+//        {
+
+//            Console.WriteLine("Digite um numero (0 para sair):");
+//            numero = int.Parse(Console.ReadLine());
+
+//            soma += numero;
+
+
+//        }
+//        Console.WriteLine("A soma dos numeros informados é:" + soma);
+                
+//    }
+//}
+
+
+
